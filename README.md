@@ -1,8 +1,8 @@
 # btc-race-4h-20261201-1000-entry
 
 [![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
-[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/nurdiyanto-87/btc-race-4h-20261201-1000-entry/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
-[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/nurdiyanto-87/btc-race-4h-20261201-1000-entry/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/nurdiyanto-87/btc-race-4h-20261201-entry/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/nurdiyanto-87/btc-race-4h-20261201-entry/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 A trend-and-churn BTC scalp bot for the make.fun "BTC scalp race on 1-minute bars" bounty. It trades Coinbase Wrapped BTC (CBBTC) against USDC on one-minute bars, long only, from $1,000 of paper money. Three sleeves share the capital: a trend-following core (6 x $100) that ladders in on uptrends and out on downtrends, a pace engine (up to 3 x $100) that keeps the 20-trade race bar in reach, and a mean-reversion sleeve (up to 4 x $100) for the chop. Pure Python standard library, integer math only, fully deterministic. Dev window: net PnL +$6.68, 222 trades, max drawdown 2.8%.
 
